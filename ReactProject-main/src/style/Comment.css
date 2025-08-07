@@ -1,0 +1,20 @@
+.comment-container {
+    border: 1px solid black; /* מסגרת שחורה דקה */
+    padding: 10px; /* מרווח פנימי */
+    margin-bottom: 10px; /* רווח בין תגובות */
+    background-color: #f9f9f9; /* צבע רקע בהיר */
+    border-radius: 5px; /* פינות מעוגלות */
+  }
+  
+  .comment-container h2 {
+    margin: 5px 0; /* מרווח בין השורות */
+    font-size: 16px; /* גודל טקסט */
+    color: #333; /* צבע טקסט כהה */
+  }
+  
+  .key {
+    font-weight: bold; /* טקסט מודגש */
+    color: #000; /* צבע שחור */
+    color: rgb(155, 35, 35);
+  }
+  

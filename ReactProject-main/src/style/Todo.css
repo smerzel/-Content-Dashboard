@@ -1,0 +1,183 @@
+/* סגנון כללי */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* עיצוב רקע הדפים */
+body {
+  background-color: #e1eff7; /* כחול רך בהיר מאוד */
+  font-family: 'Arial', sans-serif;
+  color: #333;
+}
+
+/* כותרות הדף */
+.page-title {
+  font-size: 24px;
+  color: #2196f3; /* כחול כהה אך רך */
+  text-align: center;
+  margin-bottom: 20px;
+}
+
+/* כל משימה */
+.todo-item {
+  background-color: #ffffff;
+  border: 1px solid #ddd;
+  border-radius: 10px;
+  padding: 20px;
+  margin: 10px 0;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+  transition: transform 0.3s ease-in-out;
+}
+
+.todo-item:hover {
+  transform: translateY(-5px); /* אפקט ריחוף עדין */
+}
+
+.todo-title {
+  font-size: 16px;
+  color: #2196f3; /* כחול כהה אך רך */
+  font-weight: 600;
+  margin-bottom: 10px;
+}
+
+.todo-id {
+  font-size: 14px;
+  color: #666;
+  margin-bottom: 10px;
+}
+
+.todo-item label {
+  display: flex;
+  align-items: center;
+  font-size: 16px;
+  color: #333;
+}
+
+.todo-item button {
+  background-color: #2196f3; /* כחול כהה אך רך */
+  color: white;
+  border: none;
+  padding: 10px 15px;
+  border-radius: 5px;
+  font-weight: 600;
+  cursor: pointer;
+  margin-right: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.todo-item button:hover {
+  background-color: #3b6b8f; /* כחול כהה יותר */
+}
+
+/* דף רשימת המשימות */
+.todos-container {
+  margin: 30px auto;
+  font-family: 'Arial', sans-serif;
+  width: 90%;
+  max-width: 1200px;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.todos-list {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+  padding: 20px;
+  background-color: #f9f9f9;
+  border-radius: 8px;
+  margin-top: 20px;
+}
+
+
+
+.todos-list .todo-item:hover {
+  background-color: #d0e4f7; /* תכלת בהיר יותר */
+}
+
+/* כפתורים */
+button {
+  background-color: #2196f3; /* כחול כהה אך רך */
+  color: white;
+  border: none;
+  padding: 12px 18px;
+  font-weight: 600;
+  border-radius: 8px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+button:hover {
+  background-color: #3b6b8f; /* כחול כהה יותר */
+}
+
+.todos-container input {
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin: 5px;
+  width: 200px;
+  font-size: 16px;
+}
+
+.todos-container select {
+  padding: 8px 12px;
+  border-radius: 8px;
+  margin: 5px;
+  font-size: 16px;
+  border: 1px solid #ddd;
+}
+
+/* כפתורים ומנועים לפעולה */
+button:focus, input:focus, select:focus {
+  outline: none;
+  border-color: #2196f3; /* כחול כהה */
+}
+
+/* מסך ה-New ו-Update */
+.newTodos {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  background-color: #ffffff;
+  padding: 40px;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+}
+
+.newTodos input {
+  padding: 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin-bottom: 20px;
+  width: 250px;
+  font-size: 16px;
+}
+
+.newTodos button {
+  background-color: #2196f3;
+  padding: 12px 20px;
+  font-weight: 600;
+  border-radius: 8px;
+  color: white;
+  border: none;
+  cursor: pointer;
+  margin-top: 10px;
+  transition: background-color 0.3s ease;
+}
+
+.newTodos button:hover {
+  background-color: #3b6b8f;
+}
+
+.newTodos .page-title {
+  margin-bottom: 30px;
+  color: #2196f3; /* כחול כהה */
+}

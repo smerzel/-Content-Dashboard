@@ -1,0 +1,129 @@
+.posts-container {
+  margin: 20px auto; /* מרכז את הגריד */
+  font-family: Arial, sans-serif; /* פונטים ברורים */
+  height: 85vh; /* גובה של 85% מגובה המסך */
+  width: 135vh; /* רוחב כמעט מלא */
+  max-width: 1200px; /* הגבלת רוחב למסכים רחבים */
+  display: flex;
+  flex-direction: column;
+  overflow: hidden; /* מניעת גלילה חיצונית */
+  background-color: #ffffff; /* צבע רקע לבן */
+  border: 1px solid #e0e0e0; /* גבול עדין */
+  border-radius: 16px; /* פינות עגולות */
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1); /* צל עדין */
+  padding: 20px; /* ריווח פנימי */
+}
+
+
+.posts-container input{
+  padding: 8px 12px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  margin: 5px;
+  width: 400px;
+  font-size: 16px;
+}
+.posts-list {
+  display: grid; /* הפעלה של גריד */
+  grid-template-columns: repeat(2, 0.5fr); /* שתי עמודות שוות */
+  /* רווח בין הפוסטים */
+  flex: 1;
+  overflow-y: auto;
+  padding: 0px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #f9f9f9;
+}
+
+
+.post {
+    max-width: none; /* מסיר מגבלת רוחב */
+  
+  
+  /* max-width: 100%; 
+  max-height: 100%; */
+  padding: 10px; /* ריווח פנימי */
+  border: 1px solid #ccc; /* גבול עדין */
+  border-radius: 8px; /* פינות עגולות */
+  background-color: #f7f7f7; /* רקע בהיר */
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* צל קל */
+  font-family: Arial, sans-serif;
+  color: #333;
+  width: 2000px; /* מתאים את הרוחב לגריד */
+  height: 50vh; /* גובה אחיד לפוסטים */
+  margin: 0 auto; /* מרכז את האלמנט */
+  overflow-y: auto; /* פס גלילה אנכי */
+  overflow-x: hidden; /* חוסם פס גלילה אופקי */
+  display: flex;
+  flex-direction: column; /* מוודא שהכפתורים והתוכן בפנים מסודרים אנכית */
+  justify-content: flex-start; /* מתחיל את התוכן מלמעלה, בלי רווחים בין האלמנטים */
+  gap: 5px; /* רווח קטן בין האלמנטים (אם יש יותר מכפתור אחד) */
+}
+
+
+
+/* גלילה פנימית */
+
+.post h2 {
+  margin: 5px 0; /* רווח קטן יותר */
+  font-size: 18px; /* גודל טקסט קטן יותר */
+  font-weight: bold;
+  color: #444;
+}
+
+.post button {
+  margin: 3px 3px 0 0; /* רווחים קטנים יותר */
+  padding: 6px 10px; /* כפתור קטן יותר */
+  border: none;
+  border-radius: 4px;
+  background-color: #2196f3;
+  color: #fff;
+  font-size: 15px; /* גודל טקסט קטן יותר */
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+
+.post button:hover {
+  background-color: #004999;
+}
+
+.post button:last-child {
+  margin-right: 0;
+}
+
+.post h3 {
+  font-size: 14px; /* טקסט קטן יותר */
+  color: #666;
+  margin-top: 10px; /* רווח קטן יותר */
+}
+
+.comment {
+  margin-top: 8px; /* מרווח קטן יותר */
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  background-color: #fff;
+}
+
+.comment p {
+  margin: 0;
+  font-size: 12px; /* טקסט קטן יותר */
+  color: #555;
+}
+
+.post {
+  max-width: 400px;
+  margin: 10px auto;
+  padding: 10px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background-color: #ffffff;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  transition: border-color 0.3s, background-color 0.3s;
+}
+
+.post.active {
+  border-color: red;
+  background-color: #ffe6e6; /* רקע אדום בהיר */
+  
+}

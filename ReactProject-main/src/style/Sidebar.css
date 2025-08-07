@@ -1,0 +1,52 @@
+/* Sidebar.css */
+
+/* Style the sidebar */
+.sidebar {
+  position: fixed; /* נשאר קבוע בצד */
+  top: 0; /* מיושר למעלה */
+  left: 0; /* מיושר לשמאל */
+  height: 100%; /* גובה מלא */
+  width: 200px; /* רוחב קבוע */
+  background-color: #fff; /* צבע רקע */
+  padding: 20px;
+  border-radius: 8px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; /* מיושר לשמאל */
+  z-index: 1000; /* מבטיח שהוא מעל כל השאר */
+}
+
+  
+  /* Style the sidebar links */
+  nav a {
+    text-decoration: none;
+    padding: 15px;
+    color: #333;
+    font-size: 18px;
+    width: 100%; /* Ensure each link takes full width */
+    border-radius: 4px;
+    margin-bottom: 10px; /* Add space between links */
+    display: block; /* Ensure links are block elements */
+  }
+  
+  nav a:hover {
+    background-color: #f1f1f1;
+  }
+  
+  /* Sidebar button styling */
+  button {
+    padding: 12px 20px;
+    background-color: #4682b4;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+    width: 100%;
+    margin-bottom: 10px;
+  }
+  
+  button:hover {
+    background-color: #1976d2;
+  }
+  

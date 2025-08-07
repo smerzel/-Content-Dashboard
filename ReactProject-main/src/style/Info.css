@@ -1,0 +1,83 @@
+/* הגדרת עיצוב הכרטיס */
+.info-container {
+    font-family: 'Roboto', sans-serif;
+    margin: 20px auto;
+    padding: 20px;
+    width: 100%;
+    max-width: 1000px; /* להגדיל את הרוחב של הכרטיס */
+    background: linear-gradient(135deg, #6ec1e4, #89d6f3); /* גרדיאנט כחול/תכלת בהיר יותר */
+    border-radius: 15px;
+    box-shadow: 0 10px 25px rgba(0, 0, 0, 0.12);
+    color: white;
+    transition: all 0.3s ease-in-out;
+    display: grid;
+    grid-template-columns: repeat(2, 1fr); /* 2 טורים */
+    gap: 20px; /* רווח בין הטורים */
+    text-align: left; /* כל הטקסט לא במרכז */
+    padding-bottom: 20px;
+}
+
+/* כותרת ראשית */
+.info-container h1 {
+    font-size: 1.6rem;
+    color: #fff;
+    margin-bottom: 10px;
+    letter-spacing: 1px;
+}
+
+/* כותרות קטגוריות (Address, Contact, Company) */
+.info-container h2 {
+    font-size: 1.2rem;
+    color: #fff;
+    margin-top: 15px;
+    border-bottom: 1px solid #fff;
+    padding-bottom: 6px;
+    margin-bottom: 10px;
+    font-weight: 600;
+}
+
+/* פסקאות מידע */
+.info-container p {
+    font-size: 1rem;
+    color: #fff;
+    margin-bottom: 8px;
+    line-height: 1.5;
+}
+
+/* כותרות חזקות כמו ID, שם וכו' */
+.info-container strong {
+    color: #fff;
+    font-weight: 700;
+}
+
+/* בלוקי כתובת ופרטי חברה */
+.info-container address,
+.info-container .company {
+    background-color: rgba(255, 255, 255, 0.2); /* צבע רקע שקוף */
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+
+
+
+/* עיצוב בגרסת מובייל (מצמצם את התוכן יותר לכדי ריבוע) */
+@media (max-width: 768px) {
+    .info-container {
+        grid-template-columns: 1fr; /* אחד מתחת לשני */
+        max-width: 100%; /* ברוחב מסך קטן הכרטיס יתפוס 100% */
+        padding: 15px;
+        margin: 10px; /* יותר מרווח מסביב */
+    }
+
+    .info-container h1 {
+        font-size: 1.4rem;
+    }
+
+    .info-container h2 {
+        font-size: 1.1rem;
+    }
+
+ 
+}

@@ -1,0 +1,73 @@
+.photo-card {
+  border: 1px solid black;
+  border-radius: 5px;
+  padding: 10px;
+  background-color: white;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  text-align: center;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+}
+
+.photo-title {
+  font-size: 12px;
+  font-weight: bold;
+  margin-bottom: 10px;
+  color: #333;
+}
+
+.page-button {
+  font-size: 18px; /* הגדלת גודל הטקסט */
+  width: 300px; /* הגדלת רוחב הכפתור */
+  padding: 12px 16px; /* מרווח פנימי גדול יותר */
+  text-align: center;
+  border: 2px solid #0056b3; /* צבע כחול כהה יותר */
+  border-radius: 5px;
+  background-color: #007bff; /* צבע רקע כחול */
+  color: white; /* צבע טקסט לבן */
+  cursor: pointer;
+  box-sizing: border-box;
+  transition: all 0.3s ease;
+}
+
+.page-button:hover {
+  background-color: #0056b3; /* צבע כחול כהה בהובר */
+  border-color: #003f7f;
+}
+
+
+.photo-image {
+  width: 100px;
+  height: 100px;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.photos-container {
+  width: 100%;
+  padding: 20px;
+  box-sizing: border-box;
+  overflow-x: hidden;
+}
+
+.photos-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  grid-auto-rows: minmax(150px, auto);
+  gap: 15px;
+  overflow-y: scroll;
+  max-height: 80vh;
+  max-width: calc(100% - 300px); /* התאמה נוספת לתפריט */
+  border: 1px solid #ccc;
+  padding: 10px;
+  background-color: #f9f9f9;
+  margin: 0 auto; /* מרכז את הגריד */
+  margin-left: 270px; /* מוסיף מרווח משמאל */
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 20px;
+}
